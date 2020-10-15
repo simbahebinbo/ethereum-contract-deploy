@@ -40,3 +40,10 @@ $ truffle migrate --network ganacheNet
 https://gist.github.com/plutoegg/a8794a24dfa84d0b0104141612b52977
 ```
 
+
+# 以太坊主网地址
+
+```
+0xdac17f958d2ee523a2206206994597c13d831ec7
+```
+
