@@ -15,20 +15,28 @@ Node v12.19.0
 Web3.js v1.2.1
 ```
 
-4、安装 ganache
+# 安装 ganache
 
 ```
 $ brew cask install ganache
 ```
 
-5、编译
+# 编译
 
 ```
 $ truffle compile
 ```
 
-6、部署到 ganache
+# 部署到 ganache
 
 ```
 $ truffle migrate --network ganacheNet
 ```
+
+
+# 官方代码
+
+```
+https://gist.github.com/plutoegg/a8794a24dfa84d0b0104141612b52977
+```
+
