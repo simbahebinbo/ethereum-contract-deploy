@@ -10,7 +10,7 @@ $ yarn add truffle
 $ yarn add web3
 $ truffle version                                                                                                                                           ~/github/myself/truffle-demo
 Truffle v5.1.44 (core: 5.1.44)
-Solidity - 0.7.1 (solc-js)
+Solidity - 0.4.17 (solc-js)
 Node v12.19.0
 Web3.js v1.2.1
 ```
