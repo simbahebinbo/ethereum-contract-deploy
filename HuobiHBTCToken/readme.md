@@ -6,7 +6,7 @@
 $ nvm install --lts && nvm use --lts
 $ yarn add truffle
 $ yarn add web3
-$ truffle version                                                                                                                                           ~/github/myself/truffle-demo
+$ truffle version                                                                                                                                           
 Truffle v5.1.44 (core: 5.1.44)
 Solidity - 0.5.11 (solc-js)
 Node v12.19.0
