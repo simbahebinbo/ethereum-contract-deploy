@@ -55,6 +55,6 @@ https://gist.github.com/plutoegg/a8794a24dfa84d0b0104141612b52977
 | 中文名 | 英文名 | 参数值 |
 | -----  | -----  | ----- |
 |  发行总量 | totalSupply | 10184907979686358 |
-|  代币符号 | symbol |  Tether USD |
-|  代币名称 | name | USDT |
+|  代币名称 | name |  Tether USD |
+|  代币符号  | symbol | USDT |
 |  代币精度 | decimals |  6 |

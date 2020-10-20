@@ -1,5 +1,0 @@
-build
-.idea
-yarn.lock
-node_modules
-yarn-error.log
